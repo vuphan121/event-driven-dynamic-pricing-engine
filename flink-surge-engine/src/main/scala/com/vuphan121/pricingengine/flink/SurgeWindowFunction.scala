@@ -17,11 +17,11 @@ class SurgeWindowFunction
     TimeWindow] {
 
   override def process(
-                        key: Int,
-                        context: Context,
-                        elements: Iterable[MarketplaceEvent],
-                        out: Collector[SurgeEvent]
-                      ): Unit = {
+    key: Int,
+    context: Context,
+    elements: Iterable[MarketplaceEvent],
+    out: Collector[SurgeEvent]
+  ): Unit = {
 
     var demand = 0L
     var supply = 0L
